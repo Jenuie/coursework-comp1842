@@ -12,7 +12,7 @@ const bodyParser = require('body-parser');
 // Step 2: Connect to MongoDB Atlas (Cloud Database)
 // IMPORTANT: Replace this with YOUR connection string from MongoDB Atlas!
 // Make sure to add /Tododb before the ? in the connection string
-mongoose.connect('mongodb+srv://todouser:231496as@cluster0.lem2jwx.mongodb.net/?appName=Cluster0?retryWrites=true&w=majority', {useNewUrlParser: true});// For University MongoDB (when on campus/VPN), use this instead:
+mongoose.connect('mongodb+srv://nhathuynguyen0394_db_user:<4eygSZuaLcy2ijuS>@cluster0.jrwrm8u.mongodb.net/?appName=Cluster0', {useNewUrlParser: true});// For University MongoDB (when on campus/VPN), use this instead:
 // mongoose.connect('mongodb://pm76:pm76@mongodb.tech.dmu.ac.uk:27017/pm76', {useNewUrlParser: true});
 
 // For Local MongoDB (if installed locally), use this:
